@@ -34,7 +34,7 @@
 | `tools/autocomplete-core` | `autocomplete-core.js`、`fig-specs.bin` | 终端命令联想(`useTerminalAutocomplete` 和命令说明库) |
 | `tools/ui-core` | `ui-core.js`、`i18n-zh-CN.json` | 主机列表筛选排序、分组树、快速连接解析、侧栏配置、界面文案 |
 
-桌面版和手机不适配的地方、以及手机上的改法，记在 [docs/移植对照表.md](docs/移植对照表.md)。
+
 
 ## 构建
 
