@@ -1,0 +1,8 @@
+# 取自桌面版安装包的 Google OAuth 客户端，不进仓库
+NetcattyIOS/Sync/GoogleOAuthSecrets.swift
+build/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.DS_Store
+tools/sync-core/node_modules/
